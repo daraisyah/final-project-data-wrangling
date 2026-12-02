@@ -28,7 +28,7 @@ Klik badge, lalu **Runtime → Run all**. Jalankan berurutan.
 ```bash
 git clone https://github.com/daraisyah/final-project-data-wrangling.git
 cd final-project-data-wrangling
-pip install -r requirements.txt
+pip install -r requirements.txt jupyter
 jupyter notebook
 ```
 Jalankan Jupyter dari root repo, lalu buka notebook di folder `notebooks/`.
