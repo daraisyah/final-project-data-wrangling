@@ -1,0 +1,10 @@
+Indikator,Sebelum (raw),Sesudah (cleaned)
+Jumlah baris,32833,32827
+Total missing values,15,0
+Completeness (%),99.998,100.0
+Exact duplicates,0,0
+Tempo = 0,1,0
+Loudness > 0 dB,6,6
+Tanggal rilis gagal di-parse,0,0
+Genre tidak terstandardisasi,0,0
+Tipe kolom tanggal,string/object,datetime
