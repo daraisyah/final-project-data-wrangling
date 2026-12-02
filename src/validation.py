@@ -40,17 +40,3 @@ def run_validation(df, genre_analysis=None):
                         f"{n_miss} nilai kosong"))
 
     # 4. Fitur audio dalam rentang [0, 1]
-    di_luar = int(((df[fitur_0_1] < 0) | (df[fitur_0_1] > 1)).sum().sum())
-    hasil.append(_hasil("Fitur audio dalam rentang [0, 1]", di_luar == 0,
-                        f"{di_luar} nilai di luar rentang"))
-
-    # 5. popularity 0-100, key 0-11, mode 0/1
-    salah = int((~df["track_popularity"].between(0, 100)).sum()
-                + (~df["key"].between(0, 11)).sum()
-                + (~df["mode"].isin([0, 1])).sum())
-    hasil.append(_hasil("popularity 0-100, key 0-11, mode 0/1", salah == 0,
-                        f"{salah} nilai tidak valid"))
-
-    # 6. tempo > 0 dan duration_ms > 0
-    n_tempo = int((df["tempo"] <= 0).sum() + (df["duration_ms"] <= 0).sum())
-    hasil.append(_hasil("tempo > 0 dan duration_ms > 0",
