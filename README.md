@@ -7,7 +7,7 @@ Proyek data wrangling pada dataset Spotify Songs (±32 ribu lagu, 23 kolom): pem
 data/raw/         dataset asli (spotify_songs.csv)
 data/interim/     (kosong) tempat hasil tahap antara saat notebook dijalankan
 data/processed/   (kosong) tempat data bersih hasil akhir saat notebook dijalankan
-notebooks /        notebook analisis (jalankan berurutan 01 → 03)
+notebooks /        notebook analisis (jalankan berurutan 01 → 05)
 figures/          grafik hasil analisis (dibuat saat notebook dijalankan)
 reports/          data_dictionary.csv, quality_issue_log.csv, spotify_songs_cleaned.csv
 src/              modul Python: cleaning.py, transformation.py, validation.py
