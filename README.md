@@ -23,7 +23,8 @@ Klik badge, lalu **Runtime → Run all**. Jalankan berurutan.
 | 01 Data Understanding | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/daraisyah/final-project-data-wrangling/blob/main/notebooks/01-data-understanding.ipynb) |
 | 02 Quality Assessment | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/daraisyah/final-project-data-wrangling/blob/main/notebooks/02-quality-assessment.ipynb) |
 | 03 Cleaning & Transformation | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/daraisyah/final-project-data-wrangling/blob/main/notebooks/03_cleaning_transformation.ipynb) |
-
+| 04 Validation EDA | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/daraisyah/final-project-data-wrangling/blob/main/notebooks/04-validation-eda.ipynb) |
+| 05 Kaggle Publication | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/daraisyah/final-project-data-wrangling/blob/main/notebooks/05-kaggle-publication.ipynb) |
 ### Opsi 2: Lokal
 ```bash
 git clone https://github.com/daraisyah/final-project-data-wrangling.git
