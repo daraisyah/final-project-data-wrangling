@@ -17,52 +17,6 @@
 
 ---
 
-## Daftar Isi
-
-* [A. Task A: Data Gathering and Understanding](https://www.google.com/search?q=%23a-task-a-data-gathering-and-understanding)
-* [1. Latar Belakang dan Tujuan](https://www.google.com/search?q=%231-latar-belakang-dan-tujuan)
-* [2. Sumber dan Karakteristik Dataset](https://www.google.com/search?q=%232-sumber-dan-karakteristik-dataset)
-* [3. Tiga Pertanyaan Analisis](https://www.google.com/search?q=%233-tiga-pertanyaan-analisis)
-* [4. Data Wrangling Workflow](https://www.google.com/search?q=%234-data-wrangling-workflow)
-
-
-* [B. Task B: Data Quality Assessment](https://www.google.com/search?q=%23b-task-b-data-quality-assessment)
-* [1. Identifikasi Permasalahan Kualitas Data](https://www.google.com/search?q=%231-identifikasi-permasalahan-kualitas-data)
-* [2. Bukti dan Detail Permasalahan yang Ditemukan](https://www.google.com/search?q=%232-bukti-dan-detail-permasalahan-yang-ditemukan)
-* [3. Ringkasan Data Quality Indicators](https://www.google.com/search?q=%233-ringkasan-data-quality-indicators)
-
-
-* [C. Task C: Data Cleaning and Transformation](https://www.google.com/search?q=%23c-task-c-data-cleaning-and-transformation)
-* [1. Metode Penanganan Missing Values dan Perbandingan Metode](https://www.google.com/search?q=%231-metode-penanganan-missing-values-dan-perbandingan-metode)
-* [2. Proses Data Cleaning, Transformation, dan Integration](https://www.google.com/search?q=%232-proses-data-cleaning-transformation-dan-integration)
-* [3. Alasan Pemilihan Metode Preprocessing](https://www.google.com/search?q=%233-alasan-pemilihan-metode-preprocessing)
-* [4. Hasil Sensitivity Analysis](https://www.google.com/search?q=%234-hasil-sensitivity-analysis)
-
-
-* [D. Task D: Data Validation and Reproducibility](https://www.google.com/search?q=%23d-task-d-data-validation-and-reproducibility)
-* [1. Implementasi Automated Validation Checks](https://www.google.com/search?q=%231-implementasi-automated-validation-checks)
-* [2. Hasil Validasi (PASS/FAIL)](https://www.google.com/search?q=%232-hasil-validasi-passfail)
-* [3. Perbandingan Kualitas Data Sebelum dan Sesudah Preprocessing](https://www.google.com/search?q=%233-perbandingan-kualitas-data-sebelum-dan-sesudah-preprocessing)
-* [4. Reproducibility dari Data Wrangling Pipeline](https://www.google.com/search?q=%234-reproducibility-dari-data-wrangling-pipeline)
-
-
-* [E. Task E: Exploratory Data Analysis (EDA)](https://www.google.com/search?q=%23e-task-e-exploratory-data-analysis-eda)
-* [1. Visualisasi dan Ringkasan Statistik yang Relevan](https://www.google.com/search?q=%231-visualisasi-dan-ringkasan-statistik-yang-relevan)
-* [2. Jawaban Terhadap Tiga Pertanyaan Analisis](https://www.google.com/search?q=%232-jawaban-terhadap-tiga-pertanyaan-analisis)
-* [3. Temuan Utama dan Interpretasi Hasil](https://www.google.com/search?q=%233-temuan-utama-dan-interpretasi-hasil)
-* [4. Pengaruh Preprocessing Terhadap Hasil Analisis](https://www.google.com/search?q=%234-pengaruh-preprocessing-terhadap-hasil-analisis)
-
-
-* [F. Task F: Documentation and Public Publication](https://www.google.com/search?q=%23f-task-f-documentation-and-public-publication)
-* [1. Demonstrasi GitHub Repository](https://www.google.com/search?q=%231-demonstrasi-github-repository)
-* [2. Demonstrasi Kaggle Notebook yang Telah Dipublikasikan](https://www.google.com/search?q=%232-demonstrasi-kaggle-notebook-yang-telah-dipublikasikan)
-* [3. Kesimpulan dan Keterbatasan Project](https://www.google.com/search?q=%233-kesimpulan-dan-keterbatasan-project)
-* [4. Kontribusi Masing-Masing Anggota Kelompok](https://www.google.com/search?q=%234-kontribusi-masing-masing-anggota-kelompok)
-
-
-
----
-
 ## A. Task A: Data Gathering and Understanding
 
 ### 1. Latar Belakang dan Tujuan
@@ -238,7 +192,7 @@ Ke-23 kolom dikelompokkan menjadi empat kategori utama:
 
 Seluruh langkah pembersihan dan transformasi diimplementasikan secara modular pada folder `src/`:
 
-#### `src/cleaning.py`
+#### [`src/cleaning.py`](../src/cleaning.py)
 
 ```python
 import pandas as pd
@@ -267,7 +221,7 @@ def preprocessing(df):
 
 ```
 
-#### `src/transformation.py`
+#### [`src/transformation.py`](../src/transformation.py)
 
 ```python
 import pandas as pd
@@ -314,7 +268,7 @@ Selisih antar ketiga metode sangat kecil sehingga pilihan metode tidak mengubah 
 
 ### 1. Implementasi Automated Validation Checks
 
-Fungsi `run_validation(df_clean, genre_analysis)` pada `src/validation.py` menjalankan **12 pemeriksaan otomatis** yang dikelompokkan menjadi:
+Fungsi `run_validation(df_clean, genre_analysis)` pada [`src/validation.py`](../src/validation.py) menjalankan **12 pemeriksaan otomatis** yang dikelompokkan menjadi:
 
 1. Struktur kolom dan tipe data.
 2. Kelengkapan metadata identitas (*zero missing values*).
@@ -322,7 +276,7 @@ Fungsi `run_validation(df_clean, genre_analysis)` pada `src/validation.py` menja
 4. Keunikan baris (*exact duplicate*) serta keunikan kombinasi `track-playlist-genre-subgenre`.
 5. Standardisasi genre, konsistensi `release_year` terhadap tanggal rilis, dan integritas hasil *merge*.
 
-### 2. Hasil Validasi (`reports/validation_results.csv`)
+### 2. Hasil Validasi [`reports/validation_results.csv`](validation_results.csv)
 
 * **Total check:** `12`
 * **PASS:** `12`
@@ -345,7 +299,7 @@ Fungsi `run_validation(df_clean, genre_analysis)` pada `src/validation.py` menja
 
 ### 3. Perbandingan Kualitas Data Sebelum dan Sesudah Preprocessing
 
-Hasil perbandingan disimpan pada `reports/quality_comparison.csv`:
+Hasil perbandingan disimpan pada [`reports/quality_comparison.csv`](quality_comparison.csv) :
 
 | No | Indikator | Sebelum (`raw`) | Sesudah (`cleaned`) |
 | --- | --- | --- | --- |
